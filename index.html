@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clima Agora - App de Previsão do Tempo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="relogio-container">
+                 <div class="relogio">
+                   <span id="horas">00</span>:<span id="minutos">00</span>:<span id="segundos">00</span>
+                 </div>
+         <div class="data" id="data"></div>
+    </div>
+        <h1>🌤️ Clima Agora</h1>
+        
+           <div class="busca">
+                 <input type="text" id="cidadeInput" placeholder="Digite o nome da cidade..." autocomplete="off">
+                 <button id="buscarBtn">Buscar</button>
+              </div>
+
+        <div id="resultado" class="resultado">
+            <!-- O resultado aparece aqui -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
